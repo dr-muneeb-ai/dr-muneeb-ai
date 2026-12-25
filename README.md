@@ -87,8 +87,8 @@ Add a specific active project here once its public name and status are confirmed
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=dr-muneeb-ai&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dr-muneeb-ai&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=dr-muneeb-ai&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dr-muneeb-ai&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=dr-muneeb-ai&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
