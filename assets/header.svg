@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Muneeb Bin Arshad — AI Engineer</title>
+<desc id="desc">An animated digital universe with neural links, orbiting nodes and an AI identity.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050816"/><stop offset=".55" stop-color="#0B1530"/><stop offset="1" stop-color="#180D2D"/></linearGradient>
+  <linearGradient id="neon"><stop stop-color="#22D3EE"/><stop offset=".52" stop-color="#818CF8"/><stop offset="1" stop-color="#D946EF"/></linearGradient>
+  <radialGradient id="orb"><stop stop-color="#22D3EE" stop-opacity=".26"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+<circle cx="155" cy="180" r="175" fill="url(#orb)"/><circle cx="1040" cy="180" r="190" fill="url(#orb)"/>
+<!-- Network mesh -->
+<g fill="none" stroke="#38BDF8" stroke-opacity=".42" stroke-width="1.4">
+ <path d="M0 65L100 112 190 45 280 115 360 40 445 95 520 22"/>
+ <path d="M0 275L105 220 190 305 280 245 360 320 445 260 520 338"/>
+ <path d="M100 112L105 220M190 45L190 305M280 115L280 245M360 40L360 320M445 95L445 260"/>
+ <path d="M690 25L770 90 855 35 940 110 1030 45 1110 115 1200 55"/>
+ <path d="M690 335L770 270 855 325 940 250 1030 315 1110 245 1200 300"/>
+ <path d="M770 90L770 270M855 35L855 325M940 110L940 250M1030 45L1030 315M1110 115L1110 245"/>
+</g>
+<g fill="#67E8F9" filter="url(#glow)">
+ <circle cx="100" cy="112" r="4"/><circle cx="190" cy="45" r="4"/><circle cx="280" cy="115" r="4"/><circle cx="360" cy="40" r="4"/><circle cx="445" cy="95" r="4"/>
+ <circle cx="105" cy="220" r="4"/><circle cx="190" cy="305" r="4"/><circle cx="280" cy="245" r="4"/><circle cx="360" cy="320" r="4"/>
+ <circle cx="770" cy="90" r="4"/><circle cx="855" cy="35" r="4"/><circle cx="940" cy="110" r="4"/><circle cx="1030" cy="45" r="4"/><circle cx="1110" cy="115" r="4"/>
+ <circle cx="770" cy="270" r="4"/><circle cx="855" cy="325" r="4"/><circle cx="940" cy="250" r="4"/><circle cx="1030" cy="315" r="4"/>
+</g>
+<!-- Traveling packets -->
+<g fill="#E0F2FE" filter="url(#glow)">
+ <circle r="5"><animateMotion dur="5s" repeatCount="indefinite" path="M0 65L100 112 190 45 280 115 360 40 445 95 520 22"/></circle>
+ <circle r="4"><animateMotion dur="6s" repeatCount="indefinite" path="M0 275L105 220 190 305 280 245 360 320 445 260 520 338"/></circle>
+ <circle r="5"><animateMotion dur="5.5s" repeatCount="indefinite" path="M690 25L770 90 855 35 940 110 1030 45 1110 115 1200 55"/></circle>
+ <circle r="4"><animateMotion dur="6.5s" repeatCount="indefinite" path="M690 335L770 270 855 325 940 250 1030 315 1110 245 1200 300"/></circle>
+</g>
+<!-- Central identity -->
+<text x="600" y="105" text-anchor="middle" fill="#A5F3FC" font-family="Arial,sans-serif" font-size="17" letter-spacing="8">AI ARCHITECT • AGENTIC SYSTEMS</text>
+<text x="600" y="174" text-anchor="middle" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="51" font-weight="700">MUNEEB BIN ARSHAD</text>
+<rect x="390" y="195" width="420" height="3" rx="2" fill="url(#neon)"/>
+<text x="600" y="235" text-anchor="middle" fill="#C4B5FD" font-family="Arial,sans-serif" font-size="19" letter-spacing="4">CG CUBIC GENESIS</text>
+<text x="600" y="270" text-anchor="middle" fill="#CBD5E1" font-family="Arial,sans-serif" font-size="16">LAHORE, PAKISTAN</text>
+<text x="600" y="316" text-anchor="middle" fill="#67E8F9" font-family="Arial,sans-serif" font-size="15">Turns your Journey of passion into Profit</text>
+<g fill="none" stroke="url(#neon)" stroke-width="2" filter="url(#glow)">
+ <ellipse cx="600" cy="180" rx="265" ry="145" opacity=".18"><animateTransform attributeName="transform" type="rotate" from="0 600 180" to="360 600 180" dur="35s" repeatCount="indefinite"/></ellipse>
+</g>
+</svg>

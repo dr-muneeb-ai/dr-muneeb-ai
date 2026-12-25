@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="76" viewBox="0 0 1000 76" role="img" aria-label="AI Engineer, Agentic AI Builder, LLM Systems, AI Automation">
+<rect width="1000" height="76" rx="14" fill="#080F20" stroke="#263B68"/>
+<text x="500" y="46" text-anchor="middle" font-family="monospace" font-size="23" fill="#67E8F9">
+ <tspan>FOCUS: </tspan><tspan>
+  <animate attributeName="opacity" values="1;0;1" dur="3.6s" repeatCount="indefinite"/>
+  LLM SYSTEMS  •  AGENTIC AI  •  RAG  •  AI AUTOMATION
+ </tspan>
+</text>
+</svg>
