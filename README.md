@@ -98,7 +98,7 @@ Add a specific active project here once its public name and status are confirmed
 
 <div align="center">
 
-<img src="assets/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" width="100%"/>
+<img src="assets/ai-universe.svg" alt="Animated AI Agent Network" width="100%"/>
 
 </div>
 
